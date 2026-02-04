@@ -1,0 +1,5 @@
+{
+  "name": "OmniSuggest AI Recommender",
+  "description": "An advanced e-commerce recommendation engine powered by Gemini AI, simulating collaborative and content-based filtering to provide personalized shopping experiences.",
+  "requestFramePermissions": []
+}
